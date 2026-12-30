@@ -36,6 +36,40 @@ conda activate yugdeep-rag
 
 pip install -r requirements.txt
 ```
+## PDF Ingestion (Terminal Method)
+
+You can also process PDF documents directly through the terminal.
+
+### Steps
+
+1. Place your PDF files inside the `data/documents/` folder.
+2. Activate your Conda environment:
+
+```bash
+conda activate yugdeep-rag
+```
+
+3. Run the ingestion command from the project root directory:
+
+```bash
+python -m ingestion_project.ingestion
+```
+
+4. The system will automatically:
+   - Read PDF documents.
+   - Extract text from PDFs.
+   - Split text into smaller chunks.
+   - Generate embeddings using Hugging Face.
+   - Store document chunks and embeddings in ChromaDB.
+
+### Run the Streamlit Chatbot
+
+```bash
+streamlit run app.py
+```
+
+**Note:** Terminal ingestion and Streamlit upload use the same ChromaDB vector database.
+
 
 Create a `.env` file in the project root:
 
