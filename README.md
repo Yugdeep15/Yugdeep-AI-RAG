@@ -33,8 +33,9 @@ cd Yugdeep-AI-RAG
 
 conda create -n yugdeep-rag python=3.11
 conda activate yugdeep-rag
-
 pip install -r requirements.txt
+## Environment Variables
+
 ```
 ## PDF Ingestion (Terminal Method)
 
